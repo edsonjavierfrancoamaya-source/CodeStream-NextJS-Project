@@ -21,7 +21,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 max-w-screen-2xl items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Image src="/logo.svg" alt="CodeStream Logo" width={110} height={28} />
+          <Image src="/logo.svg" alt="CodeStream Logo" width={140} height={36} />
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
           {navLinks.map((link) => (
@@ -54,7 +54,7 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <Link href="/" className="mr-6 flex items-center space-x-2 mb-6" onClick={() => setSheetOpen(false)}>
-                <Image src="/logo.svg" alt="CodeStream Logo" width={110} height={28} />
+                <Image src="/logo.svg" alt="CodeStream Logo" width={140} height={36} />
               </Link>
               <nav className="flex flex-col gap-4">
                 {navLinks.map((link) => (
