@@ -16,7 +16,7 @@ export function HeroSection() {
             <Link href="#projects">Ver Mi Trabajo</Link>
           </Button>
           <Button asChild variant="outline" size="lg">
-            <Link href="#contact">Contáctame</Link>
+            <a href="https://wa.me/13237070967" target="_blank" rel="noopener noreferrer">Contáctame</a>
           </Button>
         </div>
       </div>
