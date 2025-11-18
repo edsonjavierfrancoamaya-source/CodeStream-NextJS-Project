@@ -3,9 +3,9 @@ import type { Project, Testimonial, Skill } from '@/lib/types';
 export const projects: Project[] = [
   {
     id: 'e-commerce-platform',
-    title: 'Modern E-commerce Platform',
-    description: 'A feature-rich online store with a custom CMS.',
-    longDescription: 'This project involved building a full-stack e-commerce solution from scratch. It features a modern, responsive design, a secure checkout process with Stripe integration, and a custom content management system for easy product updates. The backend is built with Node.js and Express, while the frontend leverages React and Next.js for server-side rendering and optimal performance.',
+    title: 'Plataforma de E-commerce Moderna',
+    description: 'Una tienda en línea rica en funciones con un CMS personalizado.',
+    longDescription: 'Este proyecto implicó la construcción de una solución de comercio electrónico full-stack desde cero. Cuenta con un diseño moderno y responsivo, un proceso de pago seguro con integración de Stripe y un sistema de gestión de contenido personalizado para facilitar las actualizaciones de productos. El backend está construido con Node.js y Express, mientras que el frontend aprovecha React y Next.js para el renderizado del lado del servidor y un rendimiento óptimo.',
     technologies: ['React', 'Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'Stripe', 'Tailwind CSS'],
     imageUrl: 'https://picsum.photos/seed/101/600/400',
     imageHint: 'website screenshot',
@@ -14,9 +14,9 @@ export const projects: Project[] = [
   },
   {
     id: 'corporate-portfolio',
-    title: 'Corporate Portfolio',
-    description: 'A sleek portfolio website for a design agency.',
-    longDescription: 'A visually-driven portfolio website designed to showcase the creative work of a design agency. The site features smooth animations, a filterable project gallery, and a clean, minimalist aesthetic. Built with Gatsby for speed and GSAP for animations, it provides an engaging user experience that highlights the agency\'s talent.',
+    title: 'Portafolio Corporativo',
+    description: 'Un elegante sitio web de portafolio para una agencia de diseño.',
+    longDescription: 'Un sitio web de portafolio visualmente atractivo diseñado para mostrar el trabajo creativo de una agencia de diseño. El sitio presenta animaciones fluidas, una galería de proyectos filtrable y una estética limpia y minimalista. Construido con Gatsby para la velocidad y GSAP para las animaciones, proporciona una experiencia de usuario atractiva que resalta el talento de la agencia.',
     technologies: ['Gatsby', 'React', 'GSAP', 'Styled Components', 'Contentful'],
     imageUrl: 'https://picsum.photos/seed/102/600/400',
     imageHint: 'interface design',
@@ -24,9 +24,9 @@ export const projects: Project[] = [
   },
   {
     id: 'booking-app',
-    title: 'Mobile Booking App',
-    description: 'A cross-platform app for booking appointments.',
-    longDescription: 'This cross-platform mobile application allows users to book appointments with various service providers. Developed using React Native, it provides a native look and feel on both iOS and Android. Features include real-time availability, push notifications, and a user-friendly interface. The backend is powered by Firebase for authentication, database, and cloud functions.',
+    title: 'Aplicación Móvil de Reservas',
+    description: 'Una aplicación multiplataforma para reservar citas.',
+    longDescription: 'Esta aplicación móvil multiplataforma permite a los usuarios reservar citas con varios proveedores de servicios. Desarrollada con React Native, proporciona una apariencia nativa tanto en iOS como en Android. Las características incluyen disponibilidad en tiempo real, notificaciones push y una interfaz fácil de usar. El backend está impulsado por Firebase para autenticación, base de datos y funciones en la nube.',
     technologies: ['React Native', 'Firebase', 'TypeScript', 'Redux'],
     imageUrl: 'https://picsum.photos/seed/103/600/400',
     imageHint: 'app interface',
@@ -38,24 +38,24 @@ export const testimonials: Testimonial[] = [
   {
     id: '1',
     name: 'Jane Doe',
-    title: 'CEO of Innovate Inc.',
-    quote: 'CodeStream delivered an exceptional product that exceeded our expectations. Their attention to detail and commitment to quality is unparalleled. Highly recommended!',
+    title: 'CEO de Innovate Inc.',
+    quote: 'CodeStream entregó un producto excepcional que superó nuestras expectativas. Su atención al detalle y compromiso con la calidad no tienen comparación. ¡Muy recomendado!',
     imageUrl: 'https://picsum.photos/seed/201/100/100',
     imageHint: 'person portrait',
   },
   {
     id: '2',
     name: 'John Smith',
-    title: 'Founder of Tech Startup',
-    quote: 'Working with CodeStream was a breeze. They are professional, responsive, and incredibly talented. Our new website has received fantastic feedback from our users.',
+    title: 'Fundador de Tech Startup',
+    quote: 'Trabajar con CodeStream fue muy fácil. Son profesionales, receptivos e increíblemente talentosos. Nuestro nuevo sitio web ha recibido comentarios fantásticos de nuestros usuarios.',
     imageUrl: 'https://picsum.photos/seed/202/100/100',
     imageHint: 'man face',
   },
   {
     id: '3',
     name: 'Sarah Lee',
-    title: 'Marketing Director at Creative Co.',
-    quote: 'The team at CodeStream is top-notch. They understood our vision and brought it to life beautifully. The entire process was smooth and collaborative.',
+    title: 'Directora de Marketing en Creative Co.',
+    quote: 'El equipo de CodeStream es de primera categoría. Entendieron nuestra visión y la hicieron realidad maravillosamente. Todo el proceso fue fluido y colaborativo.',
     imageUrl: 'https://picsum.photos/seed/203/100/100',
     imageHint: 'woman smiling',
   },
@@ -64,5 +64,5 @@ export const testimonials: Testimonial[] = [
 export const skills: Skill[] = [
   'HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Express',
   'Python', 'Django', 'PostgreSQL', 'MongoDB', 'Firebase', 'GraphQL', 'REST APIs',
-  'Docker', 'Git & GitHub', 'Agile Methodologies', 'UI/UX Design'
+  'Docker', 'Git & GitHub', 'Metodologías Ágiles', 'Diseño UI/UX'
 ];

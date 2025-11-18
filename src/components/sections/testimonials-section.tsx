@@ -17,9 +17,9 @@ export function TestimonialsSection() {
     <section id="testimonials" className="w-full py-12 md:py-24 lg:py-32 bg-card">
       <div className="container">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">What My Clients Say</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">Lo Que Dicen Mis Clientes</h2>
           <p className="mx-auto max-w-[700px] text-card-foreground/80 md:text-xl/relaxed mt-4">
-            Hear from those who've experienced my work first-hand.
+            Escucha a aquellos que han experimentado mi trabajo de primera mano.
           </p>
         </div>
         <Carousel

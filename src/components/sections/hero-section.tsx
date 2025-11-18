@@ -9,14 +9,14 @@ export function HeroSection() {
           CodeStream
         </h1>
         <p className="mt-6 text-lg leading-8 text-foreground/80">
-          Full-Stack Web Developer crafting seamless digital experiences from concept to deployment.
+          Desarrollador Web Full-Stack creando experiencias digitales fluidas desde el concepto hasta la implementación.
         </p>
         <div className="mt-10 flex items-center justify-center gap-x-6">
           <Button asChild size="lg">
-            <Link href="#projects">View My Work</Link>
+            <Link href="#projects">Ver Mi Trabajo</Link>
           </Button>
           <Button asChild variant="outline" size="lg">
-            <Link href="#contact">Contact Me</Link>
+            <Link href="#contact">Contáctame</Link>
           </Button>
         </div>
       </div>

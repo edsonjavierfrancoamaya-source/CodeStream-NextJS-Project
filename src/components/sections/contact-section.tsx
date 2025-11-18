@@ -20,9 +20,9 @@ import { submitContactForm } from '@/app/actions';
 import { Loader2 } from 'lucide-react';
 
 const formSchema = z.object({
-  name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
-  email: z.string().email({ message: 'Please enter a valid email address.' }),
-  message: z.string().min(10, { message: 'Message must be at least 10 characters long.' }),
+  name: z.string().min(2, { message: 'El nombre debe tener al menos 2 caracteres.' }),
+  email: z.string().email({ message: 'Por favor, introduce una dirección de correo electrónico válida.' }),
+  message: z.string().min(10, { message: 'El mensaje debe tener al menos 10 caracteres.' }),
 });
 
 export function ContactSection() {
@@ -40,14 +40,14 @@ export function ContactSection() {
     const result = await submitContactForm(values);
     if (result.success) {
       toast({
-        title: 'Message Sent!',
+        title: '¡Mensaje Enviado!',
         description: result.message,
       });
       form.reset();
     } else {
       toast({
         variant: 'destructive',
-        title: 'Something went wrong.',
+        title: 'Algo salió mal.',
         description: result.message,
       });
     }
@@ -57,9 +57,9 @@ export function ContactSection() {
     <section id="contact" className="py-24 sm:py-32">
       <div className="container">
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">Get In Touch</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">Ponte en Contacto</h2>
           <p className="mx-auto max-w-[700px] text-foreground/80 md:text-xl/relaxed mt-4">
-            Have a project in mind or want to connect? Send me a message.
+            ¿Tienes un proyecto en mente o quieres conectar? Envíame un mensaje.
           </p>
         </div>
         <div className="mx-auto max-w-xl">
@@ -70,9 +70,9 @@ export function ContactSection() {
                 name="name"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Name</FormLabel>
+                    <FormLabel>Nombre</FormLabel>
                     <FormControl>
-                      <Input placeholder="Your Name" {...field} />
+                      <Input placeholder="Tu Nombre" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -83,9 +83,9 @@ export function ContactSection() {
                 name="email"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Email</FormLabel>
+                    <FormLabel>Correo Electrónico</FormLabel>
                     <FormControl>
-                      <Input placeholder="your.email@example.com" {...field} />
+                      <Input placeholder="tu.email@ejemplo.com" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -96,9 +96,9 @@ export function ContactSection() {
                 name="message"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Message</FormLabel>
+                    <FormLabel>Mensaje</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="Tell me about your project..." rows={6} {...field} />
+                      <Textarea placeholder="Cuéntame sobre tu proyecto..." rows={6} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -106,7 +106,7 @@ export function ContactSection() {
               />
               <Button type="submit" size="lg" disabled={form.formState.isSubmitting} className="w-full">
                 {form.formState.isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-                Send Message
+                Enviar Mensaje
               </Button>
             </form>
           </Form>

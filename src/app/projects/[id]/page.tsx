@@ -30,7 +30,7 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
             <Button asChild variant="ghost" className="pl-0">
               <Link href="/#projects">
                 <ArrowLeft className="mr-2 h-4 w-4" />
-                Back to Projects
+                Volver a Proyectos
               </Link>
             </Button>
           </div>
@@ -59,7 +59,7 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
                   <Button asChild>
                     <Link href={project.liveUrl} target="_blank">
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      Live Demo
+                      Demo en Vivo
                     </Link>
                   </Button>
                 )}
@@ -67,7 +67,7 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
                   <Button asChild variant="outline">
                     <Link href={project.repoUrl} target="_blank">
                       <Github className="mr-2 h-4 w-4" />
-                      Source Code
+                      Código Fuente
                     </Link>
                   </Button>
                 )}

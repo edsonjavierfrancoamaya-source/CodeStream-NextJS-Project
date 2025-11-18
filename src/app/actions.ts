@@ -3,9 +3,9 @@
 import { z } from 'zod';
 
 const contactSchema = z.object({
-  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email address." }),
-  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
+  name: z.string().min(2, { message: "El nombre debe tener al menos 2 caracteres." }),
+  email: z.string().email({ message: "Por favor, introduce una dirección de correo electrónico válida." }),
+  message: z.string().min(10, { message: "El mensaje debe tener al menos 10 caracteres." }),
 });
 
 export async function submitContactForm(data: { name: string; email: string; message: string; }) {
@@ -13,19 +13,19 @@ export async function submitContactForm(data: { name: string; email: string; mes
 
   if (!validatedFields.success) {
     const errorMessages = validatedFields.error.flatten().fieldErrors;
-    const firstError = Object.values(errorMessages).flat()[0] || 'Invalid data provided.';
+    const firstError = Object.values(errorMessages).flat()[0] || 'Datos proporcionados no válidos.';
     return {
       success: false,
       message: firstError,
     };
   }
   
-  // Here you would typically send an email, save to a database, etc.
-  // For this example, we'll just simulate a success response.
-  console.log('Form data submitted:', validatedFields.data);
+  // Aquí normalmente enviarías un correo electrónico, guardarías en una base de datos, etc.
+  // Para este ejemplo, solo simularemos una respuesta exitosa.
+  console.log('Datos del formulario enviados:', validatedFields.data);
   
   return {
     success: true,
-    message: 'Thank you for your message! I will get back to you soon.',
+    message: '¡Gracias por tu mensaje! Te responderé pronto.',
   };
 }

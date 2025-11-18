@@ -2,15 +2,16 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Code, Menu, Github, Linkedin } from 'lucide-react';
+import Image from 'next/image';
+import { Menu, Github, Linkedin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
-  { href: '#about', label: 'About' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#testimonials', label: 'Testimonials' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#about', label: 'Sobre mí' },
+  { href: '#projects', label: 'Proyectos' },
+  { href: '#testimonials', label: 'Testimonios' },
+  { href: '#contact', label: 'Contacto' },
 ];
 
 export function Header() {
@@ -20,8 +21,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 max-w-screen-2xl items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Code className="h-6 w-6 text-primary" />
-          <span className="font-bold">CodeStream</span>
+          <Image src="/logo.svg" alt="CodeStream Logo" width={110} height={28} />
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
           {navLinks.map((link) => (
@@ -49,13 +49,12 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
                 <Menu className="h-5 w-5" />
-                <span className="sr-only">Toggle Menu</span>
+                <span className="sr-only">Abrir Menú</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
               <Link href="/" className="mr-6 flex items-center space-x-2 mb-6" onClick={() => setSheetOpen(false)}>
-                <Code className="h-6 w-6 text-primary" />
-                <span className="font-bold">CodeStream</span>
+                <Image src="/logo.svg" alt="CodeStream Logo" width={110} height={28} />
               </Link>
               <nav className="flex flex-col gap-4">
                 {navLinks.map((link) => (
