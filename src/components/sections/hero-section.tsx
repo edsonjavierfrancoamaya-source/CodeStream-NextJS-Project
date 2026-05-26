@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
+const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '573237070967';
+
 export function HeroSection() {
   return (
     <section id="hero" className="container py-24 sm:py-32">
@@ -16,7 +18,7 @@ export function HeroSection() {
             <Link href="#projects">Ver Mi Trabajo</Link>
           </Button>
           <Button asChild variant="outline" size="lg">
-            <a href="https://wa.me/573237070967" target="_blank" rel="noopener noreferrer">Contáctame</a>
+            <a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noopener noreferrer">Contáctame</a>
           </Button>
         </div>
       </div>

@@ -3,6 +3,9 @@ import Image from "next/image";
 import { Github, Linkedin } from "lucide-react";
 import { Button } from "./ui/button";
 
+const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || 'https://github.com';
+const linkedinUrl = process.env.NEXT_PUBLIC_LINKEDIN_URL || 'https://linkedin.com';
+
 export function Footer() {
   return (
     <footer className="border-t">
@@ -17,13 +20,13 @@ export function Footer() {
         </div>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon" asChild>
-            <Link href="https://github.com" target="_blank" aria-label="GitHub">
-              <Github className="h-5 w-5" />
+            <Link href={githubUrl} target="_blank" aria-label="GitHub">
+              <Github />
             </Link>
           </Button>
           <Button variant="ghost" size="icon" asChild>
-            <Link href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
-              <Linkedin className="h-5 w-5" />
+            <Link href={linkedinUrl} target="_blank" aria-label="LinkedIn">
+              <Linkedin />
             </Link>
           </Button>
         </div>

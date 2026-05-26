@@ -2,7 +2,6 @@
 
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { z } from 'zod';
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -17,18 +16,13 @@ import {
 } from '@/components/ui/form';
 import { useToast } from '@/hooks/use-toast';
 import { submitContactForm } from '@/app/actions';
+import { contactSchema, type ContactFormValues } from '@/lib/schemas';
 import { Loader2 } from 'lucide-react';
-
-const formSchema = z.object({
-  name: z.string().min(2, { message: 'El nombre debe tener al menos 2 caracteres.' }),
-  email: z.string().email({ message: 'Por favor, introduce una dirección de correo electrónico válida.' }),
-  message: z.string().min(10, { message: 'El mensaje debe tener al menos 10 caracteres.' }),
-});
 
 export function ContactSection() {
   const { toast } = useToast();
-  const form = useForm<z.infer<typeof formSchema>>({
-    resolver: zodResolver(formSchema),
+  const form = useForm<ContactFormValues>({
+    resolver: zodResolver(contactSchema),
     defaultValues: {
       name: '',
       email: '',
@@ -36,7 +30,7 @@ export function ContactSection() {
     },
   });
 
-  const onSubmit = async (values: z.infer<typeof formSchema>) => {
+  const onSubmit = async (values: ContactFormValues) => {
     const result = await submitContactForm(values);
     if (result.success) {
       toast({
@@ -64,7 +58,7 @@ export function ContactSection() {
         </div>
         <div className="mx-auto max-w-xl">
           <Form {...form}>
-            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+            <form onSubmit={form.handleSubmit(onSubmit)} className="flex flex-col gap-8">
               <FormField
                 control={form.control}
                 name="name"
@@ -105,7 +99,7 @@ export function ContactSection() {
                 )}
               />
               <Button type="submit" size="lg" disabled={form.formState.isSubmitting} className="w-full">
-                {form.formState.isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+                {form.formState.isSubmitting && <Loader2 className="mr-2 animate-spin" />}
                 Enviar Mensaje
               </Button>
             </form>
