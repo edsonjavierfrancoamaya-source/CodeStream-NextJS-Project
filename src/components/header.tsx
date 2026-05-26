@@ -14,6 +14,9 @@ const navLinks = [
   { href: '#contact', label: 'Contacto' },
 ];
 
+const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || 'https://github.com';
+const linkedinUrl = process.env.NEXT_PUBLIC_LINKEDIN_URL || 'https://linkedin.com';
+
 export function Header() {
   const [isSheetOpen, setSheetOpen] = useState(false);
 
@@ -23,7 +26,7 @@ export function Header() {
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Image src="/logotransparente.png" alt="CodeStream Logo" width={140} height={36} />
         </Link>
-        <nav className="hidden items-center gap-6 text-sm md:flex">
+        <nav className="hidden items-center gap-6 text-sm md:flex" aria-label="Navegación principal">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -36,19 +39,19 @@ export function Header() {
         </nav>
         <div className="flex flex-1 items-center justify-end gap-2">
           <Button variant="ghost" size="icon" asChild>
-            <Link href="https://github.com" target="_blank" aria-label="GitHub">
-              <Github className="h-5 w-5" />
+            <Link href={githubUrl} target="_blank" aria-label="GitHub">
+              <Github />
             </Link>
           </Button>
           <Button variant="ghost" size="icon" asChild>
-            <Link href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
-              <Linkedin className="h-5 w-5" />
+            <Link href={linkedinUrl} target="_blank" aria-label="LinkedIn">
+              <Linkedin />
             </Link>
           </Button>
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
-                <Menu className="h-5 w-5" />
+                <Menu />
                 <span className="sr-only">Abrir Menú</span>
               </Button>
             </SheetTrigger>
@@ -56,7 +59,7 @@ export function Header() {
               <Link href="/" className="mr-6 flex items-center space-x-2 mb-6" onClick={() => setSheetOpen(false)}>
                 <Image src="/logotransparente.png" alt="CodeStream Logo" width={140} height={36} />
               </Link>
-              <nav className="flex flex-col gap-4">
+              <nav className="flex flex-col gap-4" aria-label="Navegación móvil">
                 {navLinks.map((link) => (
                   <Link
                     key={link.href}

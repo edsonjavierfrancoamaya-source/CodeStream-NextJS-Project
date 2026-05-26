@@ -44,7 +44,7 @@ export function ProjectsSection() {
               <CardFooter>
                 <Button asChild variant="link" className="p-0 h-auto">
                   <Link href={`/projects/${project.id}`}>
-                    Ver Detalles <ArrowRight className="ml-2 h-4 w-4" />
+                    Ver Detalles <ArrowRight className="ml-2" />
                   </Link>
                 </Button>
               </CardFooter>
