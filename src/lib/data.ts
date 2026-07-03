@@ -26,8 +26,8 @@ export const projects: Project[] = [
     id: 'booking-app',
     title: 'Aplicación Móvil de Reservas',
     description: 'Una aplicación multiplataforma para reservar citas.',
-    longDescription: 'Esta aplicación móvil multiplataforma permite a los usuarios reservar citas con varios proveedores de servicios. Desarrollada con React Native, proporciona una apariencia nativa tanto en iOS como en Android. Las características incluyen disponibilidad en tiempo real, notificaciones push y una interfaz fácil de usar. El backend está impulsado por Firebase para autenticación, base de datos y funciones en la nube.',
-    technologies: ['React Native', 'Firebase', 'TypeScript', 'Redux'],
+    longDescription: 'Esta aplicación móvil multiplataforma permite a los usuarios reservar citas con varios proveedores de servicios. Desarrollada con React Native, proporciona una apariencia nativa tanto en iOS como en Android. Las características incluyen disponibilidad en tiempo real, notificaciones push y una interfaz fácil de usar. El backend utiliza Node.js con PostgreSQL para una gestión de datos robusta y escalable.',
+    technologies: ['React Native', 'Node.js', 'TypeScript', 'PostgreSQL'],
     imageUrl: 'https://picsum.photos/seed/103/600/400',
     imageHint: 'app interface',
     repoUrl: '#',
@@ -63,7 +63,7 @@ export const testimonials: Testimonial[] = [
 
 export const skills: Skill[] = [
   'HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Express',
-  'Python', 'Django', 'PostgreSQL', 'MongoDB', 'Firebase', 'GraphQL', 'REST APIs',
+  'Python', 'Django', 'PostgreSQL', 'MongoDB', 'GraphQL', 'REST APIs',
   'Docker', 'Git & GitHub', 'Metodologías Ágiles', 'Diseño UI/UX'
 ];
 
