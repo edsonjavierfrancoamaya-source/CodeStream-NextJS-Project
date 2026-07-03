@@ -20,3 +20,14 @@ export type Testimonial = {
 };
 
 export type Skill = string;
+
+export type BlogPost = {
+  id: string;
+  title: string;
+  excerpt: string;
+  content: string;
+  date: string;
+  readTime: string;
+  tags: string[];
+  imageUrl: string;
+};

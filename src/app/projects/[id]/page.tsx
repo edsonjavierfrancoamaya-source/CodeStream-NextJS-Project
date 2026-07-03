@@ -27,6 +27,12 @@ export async function generateMetadata(props: { params: Promise<{ id: string }> 
       description: project.description,
       images: [{ url: project.imageUrl }],
     },
+    twitter: {
+      card: 'summary_large_image',
+      title: project.title,
+      description: project.description,
+      images: [project.imageUrl],
+    },
   };
 }
 
@@ -55,7 +61,7 @@ export default async function ProjectPage(props: { params: Promise<{ id: string 
             alt={project.title}
             fill
             className="object-cover"
-            data-ai-hint={project.imageHint}
+            priority
           />
         </div>
         <div className="space-y-6">

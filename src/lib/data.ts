@@ -1,4 +1,4 @@
-import type { Project, Testimonial, Skill } from '@/lib/types';
+import type { Project, Testimonial, Skill, BlogPost } from '@/lib/types';
 
 export const projects: Project[] = [
   {
@@ -65,4 +65,37 @@ export const skills: Skill[] = [
   'HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Express',
   'Python', 'Django', 'PostgreSQL', 'MongoDB', 'Firebase', 'GraphQL', 'REST APIs',
   'Docker', 'Git & GitHub', 'Metodologías Ágiles', 'Diseño UI/UX'
+];
+
+export const blogPosts: BlogPost[] = [
+  {
+    id: 'optimizacion-nextjs',
+    title: 'Optimización de rendimiento en Next.js',
+    excerpt: 'Técnicas clave para mejorar el rendimiento de tus aplicaciones Next.js: desde Image Optimization hasta Partial Prerendering.',
+    content: 'Next.js ofrece múltiples herramientas para optimizar el rendimiento. Entre las más importantes están la optimización automática de imágenes con next/image, la carga diferida de componentes con dynamic imports, y el renderizado híbrido con PPR. Implementar estas técnicas puede reducir el tiempo de carga hasta en un 60%.',
+    date: '2026-06-15',
+    readTime: '5 min',
+    tags: ['Next.js', 'Rendimiento', 'Optimización'],
+    imageUrl: 'https://picsum.photos/seed/301/600/400',
+  },
+  {
+    id: 'typescript-avanzado',
+    title: 'TypeScript avanzado: tipos condicionales y mapped types',
+    excerpt: 'Domina los tipos avanzados de TypeScript para escribir código más seguro y expresivo.',
+    content: 'Los tipos condicionales y mapped types son dos de las características más poderosas de TypeScript. Permiten crear tipos que se transforman basados en condiciones y mapear sobre propiedades de objetos existentes para crear nuevos tipos de forma dinámica.',
+    date: '2026-05-20',
+    readTime: '7 min',
+    tags: ['TypeScript', 'Tipos Avanzados'],
+    imageUrl: 'https://picsum.photos/seed/302/600/400',
+  },
+  {
+    id: 'tailwind-v4',
+    title: 'Novedades de Tailwind CSS v4',
+    excerpt: 'Un vistazo a las características más importantes de la nueva versión de Tailwind CSS.',
+    content: 'Tailwind CSS v4 trae un motor de primera generación con mejoras significativas en rendimiento, la nueva directiva @theme para personalización, y una integración más profunda con CSS nativo.',
+    date: '2026-04-10',
+    readTime: '4 min',
+    tags: ['CSS', 'Tailwind', 'Frontend'],
+    imageUrl: 'https://picsum.photos/seed/303/600/400',
+  },
 ];

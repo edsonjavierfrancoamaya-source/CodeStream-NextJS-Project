@@ -4,13 +4,13 @@
 
 @layer base {
   :root {
-    --background: 0 0% 94.1%; /* #F0F0F0 */
+    --background: 0 0% 94.1%;
     --foreground: 227 43% 15%;
     --card: 0 0% 100%;
     --card-foreground: 227 43% 15%;
     --popover: 0 0% 100%;
     --popover-foreground: 227 43% 15%;
-    --primary: 227 43% 25%; /* #24305E */
+    --primary: 227 43% 25%;
     --primary-foreground: 0 0% 98%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 227 43% 25%;
@@ -71,6 +71,15 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
