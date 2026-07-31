@@ -20,7 +20,7 @@ export function BlogSection() {
           </div>
         </FadeInView>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {blogPosts.map((post, index) => (
+          {blogPosts.map((post) => (
             <FadeInView key={post.id}>
               <Card className="flex flex-col overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-xl h-full">
                 <CardHeader>

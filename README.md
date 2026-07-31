@@ -5,6 +5,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
 [![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-latest-000?logo=shadcnui)](https://ui.shadcn.com)
+[![CI](https://github.com/edsonjavierfrancoamaya-source/CodeStream-NextJS-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/edsonjavierfrancoamaya-source/CodeStream-NextJS-Project/actions/workflows/ci.yml)
 
 Portafolio web personal de **CodeStream** — Desarrollador Web Full-Stack. Diseñado con un enfoque en rendimiento, accesibilidad y experiencia de usuario.
 
